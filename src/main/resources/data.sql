@@ -1,0 +1,21 @@
+INSERT INTO author (name, email) VALUES ('J.K. Rowling', 'jk@example.com');
+INSERT INTO author (name, email) VALUES ('George R.R. Martin', 'george@example.com');
+INSERT INTO author (name, email) VALUES ('J.R.R. Tolkien', 'jrr@example.com');
+INSERT INTO author (name, email) VALUES ('Isaac Asimov', 'isaac@example.com');
+INSERT INTO author (name, email) VALUES ('Arthur C. Clarke', 'arthur@example.com');
+INSERT INTO author (name, email) VALUES ('Agatha Christie', 'agatha@example.com');
+INSERT INTO author (name, email) VALUES ('Stephen King', 'stephen@example.com');
+INSERT INTO author (name, email) VALUES ('Mark Twain', 'mark@example.com');
+INSERT INTO author (name, email) VALUES ('Ernest Hemingway', 'ernest@example.com');
+INSERT INTO author (name, email) VALUES ('Jane Austen', 'jane@example.com');
+
+INSERT INTO book (title, isbn, author_id) VALUES ('Harry Potter and the Sorcerer''s Stone', '978-0590353427', 1);
+INSERT INTO book (title, isbn, author_id) VALUES ('A Game of Thrones', '978-0553103540', 2);
+INSERT INTO book (title, isbn, author_id) VALUES ('The Fellowship of the Ring', '978-0618346257', 3);
+INSERT INTO book (title, isbn, author_id) VALUES ('Foundation', '978-0553293357', 4);
+INSERT INTO book (title, isbn, author_id) VALUES ('2001: A Space Odyssey', '978-0451452733', 5);
+INSERT INTO book (title, isbn, author_id) VALUES ('Murder on the Orient Express', '978-0062073501', 6);
+INSERT INTO book (title, isbn, author_id) VALUES ('The Shining', '978-0307743657', 7);
+INSERT INTO book (title, isbn, author_id) VALUES ('The Adventures of Tom Sawyer', '978-0143039561', 8);
+INSERT INTO book (title, isbn, author_id) VALUES ('The Old Man and the Sea', '978-0684801223', 9);
+INSERT INTO book (title, isbn, author_id) VALUES ('Pride and Prejudice', '978-0141439518', 10);
